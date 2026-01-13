@@ -1,0 +1,34 @@
+version: '3.8'
+
+services:
+  webserver:
+    image: nginx:alpine
+    container_name: parking-webserver
+    ports:
+      - "80:80"
+    volumes:
+      - ./src:/var/www/html
+      - ./nginx:/etc/nginx/conf.d
+    depends_on:
+      - app
+      - db
+
+  app:
+    build:
+      context: ./php
+      dockerfile: Dockerfile
+    container_name: parking-app
+    volumes:
+      - ./src:/var/www/html
+
+  db:
+    image: mysql:8.0
+    container_name: parking-db
+    restart: always
+    environment:
+      MYSQL_DATABASE: parking_db
+      MYSQL_ROOT_PASSWORD: root
+    ports:
+      - "3307:3306"
+    volumes:
+      - ./mysql-data:/var/lib/mysql

@@ -1,0 +1,7 @@
+# Abaikan folder data database (PENTING!)
+mysql-data/
+.env
+
+# Abaikan file sistem sampah
+.DS_Store
+Thumbs.db
