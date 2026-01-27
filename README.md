@@ -7,16 +7,28 @@ Aplikasi manajemen parkir berbasis web yang dirancang untuk mempermudah pencatat
 ## 📸 Screenshots
 
 ![Dashboard Overview](src/assets/dashboard.png)
-*(Catatan: Buat folder 'assets' di repo kamu, simpan screenshot di sana, dan sesuaikan path ini)*
 
 ## ✨ Fitur Utama
 
-* **Dashboard Statistik:** Visualisasi jumlah unit terparkir dan total pendapatan (IDR).
-* **Vehicle Type Distribution:** Grafik distribusi jenis kendaraan (Truk, Mobil, Sepeda, Bus, Motor).
-* **Monthly Revenue:** Grafik pendapatan bulanan yang informatif.
-* **Manajemen Parkir:** * Input kendaraan masuk (Entry).
-    * Proses pembayaran kendaraan keluar (Exit & Payment).
-    * Riwayat data parkir lengkap.
+### 📊 Dashboard & Statistik
+* **Real-time Monitoring**: Menampilkan jumlah kendaraan yang sedang parkir (Currently Parked) secara instan.
+* **Financial Summary**: Visualisasi total pendapatan dalam format mata uang IDR.
+* **Vehicle Distribution**: Grafik batang yang mengelompokkan jumlah kendaraan berdasarkan tipe (Truk, Mobil, Sepeda, Bus, Motor).
+* **Revenue Trends**: Grafik bulanan untuk memantau performa pendapatan dari waktu ke waktu.
+
+### 📥 Manajemen Kendaraan Masuk (Vehicle Entry)
+* **Ticket Generation**: Input nomor plat kendaraan dan pemilihan jenis kendaraan melalui dropdown menu.
+* **Validation**: Sistem siap mencetak tiket masuk segera setelah tombol "Generate Ticket" ditekan.
+
+### 📤 Manajemen Keluar & Pembayaran (Exit & Payment)
+* **Smart Search**: Mencari data kendaraan berdasarkan nomor plat untuk memproses transaksi keluar.
+* **Automated Calculation**: Sistem secara otomatis menghitung durasi parkir (dalam jam) dan total biaya (Total Due) yang harus dibayar.
+* **Payment Confirmation**: Verifikasi pembayaran sebelum kendaraan dinyatakan keluar dari sistem.
+
+### 📂 Data & Riwayat Parkir (Parking Data)
+* **Currently Parked**: Daftar kendaraan yang masih berada di area parkir lengkap dengan Ticket ID, nomor plat, dan waktu masuk.
+* **Parking History**: Rekapitulasi data kendaraan yang sudah keluar, mencakup waktu masuk/keluar, durasi total, hingga biaya parkir yang telah dibayar.
+* **Management Actions**: Tersedia opsi untuk membatalkan antrean (Cancel) atau menghapus riwayat data jika diperlukan.
 
 ## 🛠️ Tech Stack
 
