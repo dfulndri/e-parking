@@ -7,9 +7,6 @@ Aplikasi manajemen parkir berbasis web yang dirancang untuk mempermudah pencatat
 ## 📸 Screenshots
 
 ![Dashboard Overview](src/assets/dashboard.png)
-![Exit & Payment](src/assets/exit_payment.png)
-![parking_records](src/assets/parking_records.png)
-![Vihicle Entry](src/assets/vehicle_entry.png)
 *(Catatan: Buat folder 'assets' di repo kamu, simpan screenshot di sana, dan sesuaikan path ini)*
 
 ## ✨ Fitur Utama
